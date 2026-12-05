@@ -1,0 +1,13 @@
+{
+  "description": "假装上班有限公司 V6 微信小游戏手机端",
+  "projectname": "pretend-office-v6-mobile",
+  "appid": "touristappid",
+  "compileType": "game",
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "minified": true,
+    "urlCheck": true
+  },
+  "packOptions": {"ignore": []}
+}

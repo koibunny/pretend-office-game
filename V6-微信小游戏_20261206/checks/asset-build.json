@@ -1,0 +1,794 @@
+{
+  "pass": true,
+  "images": 112,
+  "sourceBytes": 46809372,
+  "encodedBytes": 8848232,
+  "ratio": 0.18902693246984814,
+  "encoding": "WebP quality 94, original dimensions and alpha; source PNG untouched",
+  "files": [
+    {
+      "source": "assets/actors/xiaomo-sit-stand-matched.png",
+      "file": "packs/actors/xiaomo-sit-stand-matched.webp",
+      "sourceBytes": 803334,
+      "bytes": 221576,
+      "sha256": "924efc7de0607bba56f05c282d8753c049cc1269e2ff55e44bba695029fe9609"
+    },
+    {
+      "source": "assets/actors/xiaomo-walk.png",
+      "file": "packs/actors/xiaomo-walk.webp",
+      "sourceBytes": 1778049,
+      "bytes": 293986,
+      "sha256": "6158aeeade53b4caee0b25fbc7e375367e807449b51e3ee71f0f238e341287e6"
+    },
+    {
+      "source": "assets/actors/xiaomo-desk.png",
+      "file": "packs/actors/xiaomo-desk.webp",
+      "sourceBytes": 1844792,
+      "bytes": 304164,
+      "sha256": "7633184429dffe8015895903992247b3dee9d731d68eabb94e0d05c6223ed289"
+    },
+    {
+      "source": "assets/actors/xiaomo-interactions.png",
+      "file": "packs/actors/xiaomo-interactions.webp",
+      "sourceBytes": 2062332,
+      "bytes": 418182,
+      "sha256": "be74c036a377e1f8bc587b0e6f0f20e86236d96a8166a1b6dd019570a3b75b77"
+    },
+    {
+      "source": "assets/actors/xiaomo-phone-cover-north.png",
+      "file": "packs/actors/xiaomo-phone-cover-north.webp",
+      "sourceBytes": 1437688,
+      "bytes": 152688,
+      "sha256": "8048a09898995f84a84062c6947bab21f8f998ce72ee41aaee92a8243ef356a9"
+    },
+    {
+      "source": "assets/actors/xiaomo-extra.png",
+      "file": "packs/actors/xiaomo-extra.webp",
+      "sourceBytes": 2008018,
+      "bytes": 381474,
+      "sha256": "499df6c7b3887ea482aaa50ba8eca3fcf729d41e49057bbf2e62cd315b797f4a"
+    },
+    {
+      "source": "assets/actors/director-walk.png",
+      "file": "packs/actors/director-walk.webp",
+      "sourceBytes": 1835876,
+      "bytes": 309040,
+      "sha256": "84a7486e799e997cc0c168a74ef55468000b91a79663e1d93b0999dc7cd0fccb"
+    },
+    {
+      "source": "assets/actors/niangao-refined.png",
+      "file": "packs/actors/niangao-refined.webp",
+      "sourceBytes": 1412805,
+      "bytes": 465100,
+      "sha256": "a480e1142cbff465f3bb27252b4163c6dc1cad773385b3d0fe667fcceeaafc40"
+    },
+    {
+      "source": "assets/actors/director-actions.png",
+      "file": "packs/actors/director-actions.webp",
+      "sourceBytes": 1610629,
+      "bytes": 536814,
+      "sha256": "58557bbd1f064a389356c2f59a52aea3d9ad7493502217e61a1109889cecda62"
+    },
+    {
+      "source": "assets/actors/xiaomo-transitions.png",
+      "file": "packs/actors/xiaomo-transitions.webp",
+      "sourceBytes": 2042147,
+      "bytes": 355872,
+      "sha256": "35ff6daefa2e797dbe6df032fee3f9c70ecbb539d22751caa444b1a70b4908d9"
+    },
+    {
+      "source": "assets/actors/xiaomo-carry-nwe.png",
+      "file": "packs/actors/xiaomo-carry-nwe.webp",
+      "sourceBytes": 1010271,
+      "bytes": 313432,
+      "sha256": "3e1d9ad171f681daf352438a8597dcd390dab306db0eb9b95a29d100f2db7c27"
+    },
+    {
+      "source": "assets/npc/xiaoli-walk.png",
+      "file": "packs/npc/xiaoli-walk.webp",
+      "sourceBytes": 1886442,
+      "bytes": 288294,
+      "sha256": "182f66f2107b5d743a4362a9c6a7f547e9d42a19e46b55d12ffb258852228c25"
+    },
+    {
+      "source": "assets/npc/laozhou-walk.png",
+      "file": "packs/npc/laozhou-walk.webp",
+      "sourceBytes": 1881120,
+      "bytes": 289066,
+      "sha256": "64588cb36b3e42673f65b3cd1a0d9196c306699b61c707ccc4a4e7a1562421da"
+    },
+    {
+      "source": "assets/npc/zhangjie-walk.png",
+      "file": "packs/npc/zhangjie-walk.webp",
+      "sourceBytes": 1981008,
+      "bytes": 320218,
+      "sha256": "3dbe726707245985b00058bd6b9deaf7eec8e3b8948cfe1d32924ed5164f1092"
+    },
+    {
+      "source": "assets/base/office-scene-ready.png",
+      "file": "assets/office-scene.webp",
+      "sourceBytes": 2112175,
+      "bytes": 379928,
+      "sha256": "673391700cf331fa48bd5cc803d00501e84a4f23f7a8dbeab2b6f9d727203c34"
+    },
+    {
+      "source": "assets/actors/food-bowl.png",
+      "file": "packs/actors/food-bowl.webp",
+      "sourceBytes": 33626,
+      "bytes": 8466,
+      "sha256": "8015c6d018a0b8ad6fff75258f576d7d82346650261ebdc4443168d861f56729"
+    },
+    {
+      "source": "assets/content/slices/puzzle/puzzle_desk.png",
+      "file": "packs/content/slices/puzzle/puzzle_desk.webp",
+      "sourceBytes": 1038692,
+      "bytes": 127732,
+      "sha256": "28607d09bfa0cb85e59e7a685199a8bda09cd39b0d64cc92d661d941c03fa8b4"
+    },
+    {
+      "source": "assets/content/slices/puzzle/puzzle_lounge.png",
+      "file": "packs/content/slices/puzzle/puzzle_lounge.webp",
+      "sourceBytes": 1021845,
+      "bytes": 127282,
+      "sha256": "c60f08da24b31d99433379ed02c1f6841ddc98a0277d93ecf2903aedd53e2a4c"
+    },
+    {
+      "source": "assets/content/slices/puzzle/puzzle_garden.png",
+      "file": "packs/content/slices/puzzle/puzzle_garden.webp",
+      "sourceBytes": 1096414,
+      "bytes": 170314,
+      "sha256": "29cc7225e0a4ba4a77d39ce0f5e67062689d2a102726e108d881ad606b0c465c"
+    },
+    {
+      "source": "assets/events/zhangjie-events.png",
+      "file": "packs/events/zhangjie-events.webp",
+      "sourceBytes": 2166973,
+      "bytes": 371922,
+      "sha256": "2a0de92e114f1d94b52bc8963e7e380f321d21c5266fb64427e509c8e271befe"
+    },
+    {
+      "source": "assets/content/slices/puzzle/puzzle_archive.png",
+      "file": "packs/content/slices/puzzle/puzzle_archive.webp",
+      "sourceBytes": 1040932,
+      "bytes": 113546,
+      "sha256": "54a5b0ad295c2c560f5875e33f84646d8df066d1e836ae7b5e038d88c317d7fa"
+    },
+    {
+      "source": "assets/events/xiaoli-events.png",
+      "file": "packs/events/xiaoli-events.webp",
+      "sourceBytes": 2125212,
+      "bytes": 380476,
+      "sha256": "d93f27aabef741b95e73aef6e3d59434d5b946dfa53e298f234dc0f52beb1ec2"
+    },
+    {
+      "source": "assets/content/slices/task/folder_blue.png",
+      "file": "packs/content/slices/task/folder_blue.webp",
+      "sourceBytes": 88199,
+      "bytes": 15196,
+      "sha256": "8e16a07c3654f8504616505055ca820d27c8be2272ac4c688fceb6b1ad83b0b0"
+    },
+    {
+      "source": "assets/content/slices/task/folder_red.png",
+      "file": "packs/content/slices/task/folder_red.webp",
+      "sourceBytes": 86900,
+      "bytes": 15638,
+      "sha256": "5271fa2af291f32b58d97eb7bc39fb104683129e01cb74a7d88a1623912be47c"
+    },
+    {
+      "source": "assets/content/slices/task/folder_green.png",
+      "file": "packs/content/slices/task/folder_green.webp",
+      "sourceBytes": 87949,
+      "bytes": 15424,
+      "sha256": "635b72a10c57f616890a4b7d0802f83a24486b92223bede81d1f9e55545d9b2a"
+    },
+    {
+      "source": "assets/content/slices/task/binder_blue_one.png",
+      "file": "packs/content/slices/task/binder_blue_one.webp",
+      "sourceBytes": 74412,
+      "bytes": 13862,
+      "sha256": "e6c07b239be3181159cb40ad72f06285878ea7e65565647a565c8a3ea5c25a4a"
+    },
+    {
+      "source": "assets/content/slices/task/folder_yellow.png",
+      "file": "packs/content/slices/task/folder_yellow.webp",
+      "sourceBytes": 83992,
+      "bytes": 16618,
+      "sha256": "90a3a09602c2271b05e7836b9140c02e690d039715c789e54cb80004cdea0fc9"
+    },
+    {
+      "source": "assets/content/slices/task/binder_blue_two.png",
+      "file": "packs/content/slices/task/binder_blue_two.webp",
+      "sourceBytes": 78180,
+      "bytes": 15136,
+      "sha256": "a9635195138acdd826e84c6fd9e09a9310127d508dacec8d959eda779cd8c3bf"
+    },
+    {
+      "source": "assets/content/slices/task/binder_red.png",
+      "file": "packs/content/slices/task/binder_red.webp",
+      "sourceBytes": 76346,
+      "bytes": 14270,
+      "sha256": "f0b23888a5b1c8b0c91fb61731694acfea6a5831be64c9996df9f1a308ade3da"
+    },
+    {
+      "source": "assets/content/slices/task/binder_green.png",
+      "file": "packs/content/slices/task/binder_green.webp",
+      "sourceBytes": 76388,
+      "bytes": 14934,
+      "sha256": "900912140717194a2472549ff9a78a47f4ae2fedae7ebcb72bfbba01aa195b15"
+    },
+    {
+      "source": "assets/content/slices/task/envelope_closed.png",
+      "file": "packs/content/slices/task/envelope_closed.webp",
+      "sourceBytes": 69570,
+      "bytes": 12744,
+      "sha256": "93772368da0bad4a529ba5627da320fe08595530498a3777cd4c2bc8066d84ef"
+    },
+    {
+      "source": "assets/events/laozhou-events.png",
+      "file": "packs/events/laozhou-events.webp",
+      "sourceBytes": 2013161,
+      "bytes": 312650,
+      "sha256": "fbc6faa8e9593e1ea614dac049a90f5da1780de4e02c25e57a297dce994cee87"
+    },
+    {
+      "source": "assets/content/slices/task/envelope_open.png",
+      "file": "packs/content/slices/task/envelope_open.webp",
+      "sourceBytes": 83518,
+      "bytes": 16726,
+      "sha256": "b427a1f163fb9f5c48182d95c954e5c3d45e9c2d8e0bcefe45e0d7ce1d1fd4a7"
+    },
+    {
+      "source": "assets/content/slices/task/paper_plain.png",
+      "file": "packs/content/slices/task/paper_plain.webp",
+      "sourceBytes": 78815,
+      "bytes": 15154,
+      "sha256": "221aea829339961c0a07c3bdaed7bff5f10c039ac03a443fb0f200e68d5ff0ad"
+    },
+    {
+      "source": "assets/content/slices/task/paper_clipped.png",
+      "file": "packs/content/slices/task/paper_clipped.webp",
+      "sourceBytes": 92331,
+      "bytes": 18628,
+      "sha256": "481f4fdf9dbcded212b1ae760d7efc8b766f971d4498f70fa74430ea72e03437"
+    },
+    {
+      "source": "assets/content/slices/task/usb_blue.png",
+      "file": "packs/content/slices/task/usb_blue.webp",
+      "sourceBytes": 74527,
+      "bytes": 19320,
+      "sha256": "a424eca7f84832391f993a748419791e4887d2fb19899f933942dcfd6ce8fe3d"
+    },
+    {
+      "source": "assets/content/slices/task/usb_red.png",
+      "file": "packs/content/slices/task/usb_red.webp",
+      "sourceBytes": 72757,
+      "bytes": 18212,
+      "sha256": "b14e3921d4779c43eca6cd2f9fe50c17b0556dc3b9562de3ab673a1adaa03ec1"
+    },
+    {
+      "source": "assets/content/slices/task/stapler_teal.png",
+      "file": "packs/content/slices/task/stapler_teal.webp",
+      "sourceBytes": 92551,
+      "bytes": 20954,
+      "sha256": "4a1625729476e71e45adfd1b417b2cbad9756c34fc3ecb102006c05c2d002d02"
+    },
+    {
+      "source": "assets/content/slices/task/tape_orange.png",
+      "file": "packs/content/slices/task/tape_orange.webp",
+      "sourceBytes": 84936,
+      "bytes": 20294,
+      "sha256": "7c3602edeeaeabe4a74c8ec8bed162f2e48b3bbf29bc483f87ef410820625d3d"
+    },
+    {
+      "source": "assets/content/slices/shop/warning_card.png",
+      "file": "packs/content/slices/shop/warning_card.webp",
+      "sourceBytes": 149870,
+      "bytes": 21436,
+      "sha256": "a821511cf1cf14ae6414dd3e6b5eb19d7b62ae10636b14aaec290854dc4b0e90"
+    },
+    {
+      "source": "assets/content/slices/shop/coffee.png",
+      "file": "packs/content/slices/shop/coffee.webp",
+      "sourceBytes": 164362,
+      "bytes": 27140,
+      "sha256": "e2a47a15bf1c2e22138bcf2ad152f3c09477cff9156f5364264344decf322cb6"
+    },
+    {
+      "source": "assets/content/slices/shop/speed_shoe.png",
+      "file": "packs/content/slices/shop/speed_shoe.webp",
+      "sourceBytes": 188209,
+      "bytes": 40030,
+      "sha256": "3e0e2d4e4bee037e4e35137f019828b3b4913e536dea96bd474948315f75014f"
+    },
+    {
+      "source": "assets/content/slices/shop/busy_mask.png",
+      "file": "packs/content/slices/shop/busy_mask.webp",
+      "sourceBytes": 204401,
+      "bytes": 40634,
+      "sha256": "943198fb8db4cd963b6412cb46d922ca44217fc164db2f7d40df7c8d56126f32"
+    },
+    {
+      "source": "assets/content/slices/shop/milk_tea.png",
+      "file": "packs/content/slices/shop/milk_tea.webp",
+      "sourceBytes": 186788,
+      "bytes": 36130,
+      "sha256": "483be66c1873f645eeaf767388e64fe0fabeb0c8f9af6879c8fe2b66c49d07c6"
+    },
+    {
+      "source": "assets/content/slices/hero/movie_idle.png",
+      "file": "packs/content/slices/hero/movie_idle.webp",
+      "sourceBytes": 75989,
+      "bytes": 18454,
+      "sha256": "874894889786ddd479abc688ea9b3d9f9da8d3a5ae3981660e80ef3fb23d9edf"
+    },
+    {
+      "source": "assets/content/slices/shop/lookout_headphones.png",
+      "file": "packs/content/slices/shop/lookout_headphones.webp",
+      "sourceBytes": 195149,
+      "bytes": 43848,
+      "sha256": "f177d21ed8d09816a4b3d6c129135c8f061fe50f51f8ba0792610c6b176b9ef8"
+    },
+    {
+      "source": "assets/content/slices/shop/secret_console.png",
+      "file": "packs/content/slices/shop/secret_console.webp",
+      "sourceBytes": 158247,
+      "bytes": 23814,
+      "sha256": "298866271189acd05daf1e093882d87fcad9d275cfae5edb43706b28396d5e15"
+    },
+    {
+      "source": "assets/content/slices/hero/movie_reaction.png",
+      "file": "packs/content/slices/hero/movie_reaction.webp",
+      "sourceBytes": 79866,
+      "bytes": 20130,
+      "sha256": "54a9cf982e15232115bcf6fb5bac309de32d09b17b2c7bca61032741178964ec"
+    },
+    {
+      "source": "assets/content/slices/hero/sleep.png",
+      "file": "packs/content/slices/hero/sleep.webp",
+      "sourceBytes": 74946,
+      "bytes": 17572,
+      "sha256": "232bf244a29caf1044198b87e9fb830cd1cd68da863ccb523dc2577366f2b9ec"
+    },
+    {
+      "source": "assets/content/slices/shop/director_leverage.png",
+      "file": "packs/content/slices/shop/director_leverage.webp",
+      "sourceBytes": 211912,
+      "bytes": 28818,
+      "sha256": "35d717a7e33f9210f6b34af729c8b7acb7661d41238307b0ab01b99be5b2c77f"
+    },
+    {
+      "source": "assets/content/slices/hero/wake.png",
+      "file": "packs/content/slices/hero/wake.webp",
+      "sourceBytes": 79323,
+      "bytes": 20246,
+      "sha256": "f250960687daa5b41e9aaa222791c03f16f1a6c7d3bbbb993ee4adcd13d3719c"
+    },
+    {
+      "source": "assets/content/slices/hero/call_idle.png",
+      "file": "packs/content/slices/hero/call_idle.webp",
+      "sourceBytes": 71234,
+      "bytes": 17512,
+      "sha256": "17ed27ba41e96711e890067b0f1917c0cb01e24e3dff74e4b560e0cb05fc71ce"
+    },
+    {
+      "source": "assets/content/slices/hero/call_talk.png",
+      "file": "packs/content/slices/hero/call_talk.webp",
+      "sourceBytes": 74155,
+      "bytes": 18596,
+      "sha256": "f2e48c7a38e5fa53cc48c8caed35bcc6f763ec3f3a3ed1e2c75b750f34f841b9"
+    },
+    {
+      "source": "assets/content/slices/hero/stub_cigarette.png",
+      "file": "packs/content/slices/hero/stub_cigarette.webp",
+      "sourceBytes": 73665,
+      "bytes": 19582,
+      "sha256": "12bea707108bdc527579766e776e3e49c0e66891f99037c6eb1712cf2172f574"
+    },
+    {
+      "source": "assets/content/slices/hero/smoke.png",
+      "file": "packs/content/slices/hero/smoke.webp",
+      "sourceBytes": 76650,
+      "bytes": 20704,
+      "sha256": "5ce756a4b1e1556046c9dfbd7047c869b89a25ce99daebdab73b8abcd1ee039b"
+    },
+    {
+      "source": "assets/content/slices/hero/pickup_rise.png",
+      "file": "packs/content/slices/hero/pickup_rise.webp",
+      "sourceBytes": 72371,
+      "bytes": 17784,
+      "sha256": "390ec09c541c2a061707aa11de9310d8231ad8f172fa39c2119ecaa3b6dc7c81"
+    },
+    {
+      "source": "assets/content/slices/hero/pickup_reach.png",
+      "file": "packs/content/slices/hero/pickup_reach.webp",
+      "sourceBytes": 82629,
+      "bytes": 20868,
+      "sha256": "83370a2943a3187f9ceafc1aa59df9f7a2095e19bf0a86f01a4a9969a0dd64a4"
+    },
+    {
+      "source": "assets/content/slices/hero/carry_south.png",
+      "file": "packs/content/slices/hero/carry_south.webp",
+      "sourceBytes": 73861,
+      "bytes": 17868,
+      "sha256": "cab186ae43d5f23c9ae2e9e7cb666130a9f93fe91d8176821ad41b7e220aa088"
+    },
+    {
+      "source": "assets/content/slices/hero/carry_north.png",
+      "file": "packs/content/slices/hero/carry_north.webp",
+      "sourceBytes": 66201,
+      "bytes": 16764,
+      "sha256": "7aff0a39a42323b2a5f608ca4426f0450bdef894b5e649538b2766b7a55cee4f"
+    },
+    {
+      "source": "assets/content/slices/hero/sit_transition.png",
+      "file": "packs/content/slices/hero/sit_transition.webp",
+      "sourceBytes": 78260,
+      "bytes": 20108,
+      "sha256": "2d8099c88bf6a5b332db5a382285b5f7100e18f79e067486573108fb80c84e91"
+    },
+    {
+      "source": "assets/content/slices/hero/stand_transition.png",
+      "file": "packs/content/slices/hero/stand_transition.webp",
+      "sourceBytes": 82300,
+      "bytes": 21022,
+      "sha256": "f9238ad598809f6ae53a58af46962e86908c351e05880f8fac95beaeed57a709"
+    },
+    {
+      "source": "assets/content/slices/hero/wc_game.png",
+      "file": "packs/content/slices/hero/wc_game.webp",
+      "sourceBytes": 73458,
+      "bytes": 17992,
+      "sha256": "98c6877b1fc5fb172a659a202fd29915ea6156b9b64fddb71a8509eddf4688c0"
+    },
+    {
+      "source": "assets/content/slices/hero/wc_lock.png",
+      "file": "packs/content/slices/hero/wc_lock.webp",
+      "sourceBytes": 74804,
+      "bytes": 18118,
+      "sha256": "246e7e52f59b0d83e54b140fae8f07a17c737ed95d06bedfa0304e21ab0088ea"
+    },
+    {
+      "source": "assets/content/slices/npc/xiaoli_idle.png",
+      "file": "packs/content/slices/npc/xiaoli_idle.webp",
+      "sourceBytes": 120132,
+      "bytes": 26754,
+      "sha256": "2bd0a1d1fe51159478a56dbaa75d48a28680297331ad15147b2369ba5057e4e0"
+    },
+    {
+      "source": "assets/content/slices/npc/xiaoli_whisper.png",
+      "file": "packs/content/slices/npc/xiaoli_whisper.webp",
+      "sourceBytes": 117845,
+      "bytes": 26710,
+      "sha256": "ba34d6224ff09c1060c4f020b8575ddce7cc1097dc5d52dbdc2f82c545e56c36"
+    },
+    {
+      "source": "assets/content/slices/npc/zhangjie_idle.png",
+      "file": "packs/content/slices/npc/zhangjie_idle.webp",
+      "sourceBytes": 130909,
+      "bytes": 28754,
+      "sha256": "ea3e44fe79121da0cd18fe7fbfef3bb8e5472fb3d4e6f513f21ef657aff608a7"
+    },
+    {
+      "source": "assets/content/slices/npc/xiaoli_lookout.png",
+      "file": "packs/content/slices/npc/xiaoli_lookout.webp",
+      "sourceBytes": 127416,
+      "bytes": 29234,
+      "sha256": "8eea70f053ce8e84c06e74bff95fba8e5173f29d72be1c5a554357cbe4ee135e"
+    },
+    {
+      "source": "assets/content/slices/npc/zhangjie_comfort.png",
+      "file": "packs/content/slices/npc/zhangjie_comfort.webp",
+      "sourceBytes": 134426,
+      "bytes": 30072,
+      "sha256": "bef0616551b48df20def1dfd377ff4e9028fb2ad5a25be2d84ca44705db27bd3"
+    },
+    {
+      "source": "assets/content/slices/npc/zhangjie_tea.png",
+      "file": "packs/content/slices/npc/zhangjie_tea.webp",
+      "sourceBytes": 131576,
+      "bytes": 28988,
+      "sha256": "717509dbe12881830cce91e7e61bcd9724626878442cb102c3070c461e3fe82b"
+    },
+    {
+      "source": "assets/content/slices/npc/laozhou_idle.png",
+      "file": "packs/content/slices/npc/laozhou_idle.webp",
+      "sourceBytes": 117001,
+      "bytes": 25456,
+      "sha256": "aa5f1fe40974cf254d81c063b2eaf62b839226b295cbd5377efebf1aa32a02a5"
+    },
+    {
+      "source": "assets/content/slices/npc/laozhou_speech.png",
+      "file": "packs/content/slices/npc/laozhou_speech.webp",
+      "sourceBytes": 138139,
+      "bytes": 31522,
+      "sha256": "ab527a2c2d8cf32058339f8e9119ef43934bed14f86c40d87011023e3a43c8e5"
+    },
+    {
+      "source": "assets/content/slices/npc/laozhou_inspect.png",
+      "file": "packs/content/slices/npc/laozhou_inspect.webp",
+      "sourceBytes": 124258,
+      "bytes": 26990,
+      "sha256": "35713b17bea173916088cebd7f750b2c73c1e91ca88c8107e10ae09b58461a20"
+    },
+    {
+      "source": "assets/content/slices/support_action/director_game_1.png",
+      "file": "packs/content/slices/support_action/director_game_1.webp",
+      "sourceBytes": 192643,
+      "bytes": 37926,
+      "sha256": "e5858063a84e2270434528ce58bffe2bf1c9403cd4b53158f20d97491cc1298f"
+    },
+    {
+      "source": "assets/content/slices/support_action/director_reprimand.png",
+      "file": "packs/content/slices/support_action/director_reprimand.webp",
+      "sourceBytes": 202240,
+      "bytes": 40194,
+      "sha256": "9321ed66c8dc5c89652eafab3d1574331916d87507f4f8c07c96702ca448360c"
+    },
+    {
+      "source": "assets/content/slices/support_action/director_game_2.png",
+      "file": "packs/content/slices/support_action/director_game_2.webp",
+      "sourceBytes": 198216,
+      "bytes": 39122,
+      "sha256": "0612a98f8cee9359cdfce9eb414c0f750194a6ab48053ea51d328b893b50f676"
+    },
+    {
+      "source": "assets/content/slices/support_action/director_caught.png",
+      "file": "packs/content/slices/support_action/director_caught.webp",
+      "sourceBytes": 191687,
+      "bytes": 38554,
+      "sha256": "229666af8518150f5cd5c96b52a77e485d4d63fd9c7be2f349706ac948765507"
+    },
+    {
+      "source": "assets/content/slices/support_action/cat_eat_1.png",
+      "file": "packs/content/slices/support_action/cat_eat_1.webp",
+      "sourceBytes": 138016,
+      "bytes": 29836,
+      "sha256": "aac700e4e1ba418ca431b189d2156d32f619a3b53f01969aadd415352e625364"
+    },
+    {
+      "source": "assets/content/slices/support_action/cat_eat_2.png",
+      "file": "packs/content/slices/support_action/cat_eat_2.webp",
+      "sourceBytes": 146670,
+      "bytes": 32496,
+      "sha256": "5b9fe6a4d44fdcaf69b959dff016549f17e52d4f1a8c62df289bcb744a113889"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_shoes.png",
+      "file": "packs/content/slices/skill/skill_shoes.webp",
+      "sourceBytes": 78532,
+      "bytes": 16352,
+      "sha256": "0977507445cf11c224fb30f76b2c2a31bd90e7cb6f94fbd68b4fa4bdcf21169d"
+    },
+    {
+      "source": "assets/content/slices/support_action/cat_meow.png",
+      "file": "packs/content/slices/support_action/cat_meow.webp",
+      "sourceBytes": 149509,
+      "bytes": 33354,
+      "sha256": "82afdd4174bf7b7aed92f908d5de15ce8ca099bd5c1bdc324351015a9cc7e985"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_shortcut.png",
+      "file": "packs/content/slices/skill/skill_shortcut.webp",
+      "sourceBytes": 85198,
+      "bytes": 16816,
+      "sha256": "e33b201adb3cb930282902677bf03111332c1837723d291f8b44abbf23cf100a"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_dash.png",
+      "file": "packs/content/slices/skill/skill_dash.webp",
+      "sourceBytes": 87442,
+      "bytes": 22900,
+      "sha256": "ad2fb55101f13b29cfc361b083e6f3fd24c60c9f938bed9e54f61ddda148bdd1"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_cat_friend.png",
+      "file": "packs/content/slices/skill/skill_cat_friend.webp",
+      "sourceBytes": 83768,
+      "bytes": 18880,
+      "sha256": "baf6bc6d8ef307e05480b51f74d83d9799a05fdb1c50045c8ad8f2db4d1d91c8"
+    },
+    {
+      "source": "assets/content/slices/support_action/cat_stretch.png",
+      "file": "packs/content/slices/support_action/cat_stretch.webp",
+      "sourceBytes": 160367,
+      "bytes": 37582,
+      "sha256": "4d716a0d5ab40632749aaa33119ed85629d2bcf208df5dfee03ca48b513b5ca4"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_slack_master.png",
+      "file": "packs/content/slices/skill/skill_slack_master.webp",
+      "sourceBytes": 104319,
+      "bytes": 19976,
+      "sha256": "f838f8c8f790674508b30d6fc8ee9cdb671cc137e6b240b592cb7aed2d26ba00"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_feed_combo.png",
+      "file": "packs/content/slices/skill/skill_feed_combo.webp",
+      "sourceBytes": 80782,
+      "bytes": 16864,
+      "sha256": "c268d7101b356f4c68a9613e11ef1065c74d067fdb5a3bcb7143e267b9792848"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_busy_master.png",
+      "file": "packs/content/slices/skill/skill_busy_master.webp",
+      "sourceBytes": 72943,
+      "bytes": 18752,
+      "sha256": "e89dd5dbabe06714e7df99a951c6704b2b76334d571345b7d7e23114d57c1202"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_silent_headphones.png",
+      "file": "packs/content/slices/skill/skill_silent_headphones.webp",
+      "sourceBytes": 91201,
+      "bytes": 22456,
+      "sha256": "6021ec9dff3d4d9c11390586446e5a24dcbe54d37d5867f8f064a8daae58de79"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_lookout.png",
+      "file": "packs/content/slices/skill/skill_lookout.webp",
+      "sourceBytes": 98171,
+      "bytes": 21168,
+      "sha256": "efd2057520ffe890d1c7d4c2d666a6d48745206b72e8d6c0213a5c6dbca29243"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_leverage.png",
+      "file": "packs/content/slices/skill/skill_leverage.webp",
+      "sourceBytes": 83070,
+      "bytes": 11954,
+      "sha256": "f583575c2ec440c8978498c4e089ae2d7daecb283d70fbc528153f8b4e5a81eb"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_calculation.png",
+      "file": "packs/content/slices/skill/skill_calculation.webp",
+      "sourceBytes": 95008,
+      "bytes": 13256,
+      "sha256": "c8b43f4eba2196c3ede939b969b2c8bfd166097e18ca29a210251aed711cbb05"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_trust.png",
+      "file": "packs/content/slices/skill/skill_trust.webp",
+      "sourceBytes": 98855,
+      "bytes": 25264,
+      "sha256": "7089428f867135f9b8e674dd3f33240cfc615fe87f33f9e780d3164fa0c4c999"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_overtime.png",
+      "file": "packs/content/slices/skill/skill_overtime.webp",
+      "sourceBytes": 103988,
+      "bytes": 21842,
+      "sha256": "e9a89c695b342bff83d3c5c68854f9cfec8fe7ea1b79b1ebd99b01630cea78d3"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_puzzle.png",
+      "file": "packs/content/slices/skill/skill_puzzle.webp",
+      "sourceBytes": 73402,
+      "bytes": 16650,
+      "sha256": "dc4852516789674803751d89bb7ab09d866270917629e2f3415db18c789bf9a1"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_income.png",
+      "file": "packs/content/slices/skill/skill_income.webp",
+      "sourceBytes": 87070,
+      "bytes": 18494,
+      "sha256": "9bc640123a81bdd807989b93e58734d5799c138c359e752251e3faad07a7c54a"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_official_pass.png",
+      "file": "packs/content/slices/skill/skill_official_pass.webp",
+      "sourceBytes": 99634,
+      "bytes": 15762,
+      "sha256": "6cd0ae96deefca95ad3bbe8b1854ff92d97b30003072b7faa60b7d2d874fd889"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_discount.png",
+      "file": "packs/content/slices/skill/skill_discount.webp",
+      "sourceBytes": 75254,
+      "bytes": 17450,
+      "sha256": "3245488eff8e76a2bc0bc78d94557eed6d76bd053ee7978f230ce0128ec8fc4b"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_mood_capacity.png",
+      "file": "packs/content/slices/skill/skill_mood_capacity.webp",
+      "sourceBytes": 55113,
+      "bytes": 10966,
+      "sha256": "e1f45cf0a14a59e29dcfa9a386a868db7d2f98918dee9425c647c6f773821be3"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_card_back.png",
+      "file": "packs/content/slices/skill/skill_card_back.webp",
+      "sourceBytes": 87932,
+      "bytes": 12816,
+      "sha256": "fe0e290b1dfbd47dd3d259be166f925cb9cb4c03354ba29170d0494e8f9ddd67"
+    },
+    {
+      "source": "assets/content/slices/skill/skill_tea_stock.png",
+      "file": "packs/content/slices/skill/skill_tea_stock.webp",
+      "sourceBytes": 116500,
+      "bytes": 23650,
+      "sha256": "0711f77d8e482b458a0ebb8261398aeb48f7f05496df6e8610cb737037e31caa"
+    },
+    {
+      "source": "assets/content/slices/vignette/weekend_overtime.png",
+      "file": "packs/content/slices/vignette/weekend_overtime.webp",
+      "sourceBytes": 208037,
+      "bytes": 40504,
+      "sha256": "a57ddd81f458de8c60964ccdf9345744ead7e2a8001f1438917ef3bac7bd607b"
+    },
+    {
+      "source": "assets/content/slices/vignette/weekend_home.png",
+      "file": "packs/content/slices/vignette/weekend_home.webp",
+      "sourceBytes": 200416,
+      "bytes": 38806,
+      "sha256": "a33bbf2435c2f7b99646009fa35c13c4a5b73d351e56ce1d18b2b3e53c7b4c87"
+    },
+    {
+      "source": "assets/content/slices/vignette/weekend_movie.png",
+      "file": "packs/content/slices/vignette/weekend_movie.webp",
+      "sourceBytes": 184813,
+      "bytes": 31616,
+      "sha256": "91c5c4a5324e0988e64eb5ad7bc607ca55a6220fba669807c996b1b2ffa3c237"
+    },
+    {
+      "source": "assets/content/slices/vignette/weekend_park.png",
+      "file": "packs/content/slices/vignette/weekend_park.webp",
+      "sourceBytes": 222814,
+      "bytes": 50020,
+      "sha256": "a73a915ce52eae4d11a7d44ef6b23e54250e81d7e347b7f749d4119e54e2f217"
+    },
+    {
+      "source": "assets/content/slices/vignette/ending_eliminated.png",
+      "file": "packs/content/slices/vignette/ending_eliminated.webp",
+      "sourceBytes": 215129,
+      "bytes": 34642,
+      "sha256": "76ad8b75579e42323cf305cd8e4a02dda86296a63a123528797ff8569a3eade0"
+    },
+    {
+      "source": "assets/content/slices/vignette/weekend_trip.png",
+      "file": "packs/content/slices/vignette/weekend_trip.webp",
+      "sourceBytes": 227015,
+      "bytes": 46654,
+      "sha256": "2f47d3633e15394a3c62bee21fe07435b938a3ada2a6911242d5ef68a7313bc8"
+    },
+    {
+      "source": "assets/content/slices/vignette/ending_godfather.png",
+      "file": "packs/content/slices/vignette/ending_godfather.webp",
+      "sourceBytes": 197104,
+      "bytes": 41446,
+      "sha256": "a52b41231ef70e81ab5caf591658c7f4cfb63119cc0da4f755a0c328c540d189"
+    },
+    {
+      "source": "assets/content/slices/vignette/ending_overtime.png",
+      "file": "packs/content/slices/vignette/ending_overtime.webp",
+      "sourceBytes": 196376,
+      "bytes": 34236,
+      "sha256": "84442741c0484d7b1b112c6a8d345805c4dd425fc70061354e319ab5e3f00441"
+    },
+    {
+      "source": "assets/content/slices/vignette/ending_promoted.png",
+      "file": "packs/content/slices/vignette/ending_promoted.webp",
+      "sourceBytes": 199307,
+      "bytes": 48096,
+      "sha256": "25914a52117247b7c856cd2c10e025aa05b7070ab4d04df82adeabc95a8822a9"
+    },
+    {
+      "source": "assets/content/slices/vignette/ending_slack_core.png",
+      "file": "packs/content/slices/vignette/ending_slack_core.webp",
+      "sourceBytes": 164970,
+      "bytes": 35928,
+      "sha256": "79802ef8450957faf59160375aaca01904b1e4abc2af8a48ae3a4928133275a1"
+    },
+    {
+      "source": "assets/content/slices/vignette/ending_confirmed.png",
+      "file": "packs/content/slices/vignette/ending_confirmed.webp",
+      "sourceBytes": 150609,
+      "bytes": 38278,
+      "sha256": "209e044616df7f11e202887875b53f52f20aa6417c3ebc77f7b79d44a7ce9327"
+    },
+    {
+      "source": "assets/content/slices/vignette/weekly_report.png",
+      "file": "packs/content/slices/vignette/weekly_report.webp",
+      "sourceBytes": 149988,
+      "bytes": 31692,
+      "sha256": "cb6f14af04ad438ca985caa8451a925fd34b5c87d222094adc724f8105d1be58"
+    }
+  ]
+}

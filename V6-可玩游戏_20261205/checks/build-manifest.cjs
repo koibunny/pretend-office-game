@@ -1,0 +1,5 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),source=path.resolve(root,'../V6-美术整合_20261205-v2'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(i=>i.isDirectory()?walk(path.join(dir,i.name)):[path.join(dir,i.name)]);}
+const entries=walk(path.join(root,'assets')).sort().map(file=>({path:path.relative(root,file).replaceAll('\\','/'),bytes:fs.statSync(file).size,sha256:sha(fs.readFileSync(file))}));let matched=0;if(fs.existsSync(source))for(const item of entries){assert.equal(sha(fs.readFileSync(path.join(source,item.path))),item.sha256,'Copied asset differs: '+item.path);matched++;}
+fs.writeFileSync(path.join(__dirname,'asset-manifest.json'),JSON.stringify(entries,null,2));const result={assets:entries.length,bytes:entries.reduce((n,x)=>n+x.bytes,0),matchedFormalArtSource:matched||null};fs.writeFileSync(path.join(__dirname,'source-copy-check.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));

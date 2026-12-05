@@ -1,0 +1,47 @@
+# Publish the current, reproducible game projects; keep production archives local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/V1-假装上班公司游戏策划.md
+!/V2-假装上班公司游戏策划.md
+!/V6-微信小游戏制作交付_20261206.md
+!/V6-游戏制作交付_20261205.md
+!/V6-可玩游戏_20261205/
+!/V6-可玩游戏_20261205/**
+!/V6-微信小游戏_20261206/
+!/V6-微信小游戏_20261206/**
+!/V6-启动修复_20261206/
+!/V6-启动修复_20261206/**
+!/V6-开始游戏.html
+!/V6-开始游戏.cmd
+
+# Generated standalone bundle can be rebuilt from the included sources.
+/V6-启动修复_20261206/V6-离线试玩.html
+/V6-启动修复_20261206/previews/
+
+# Retrieved documentation snapshots, machine-specific reports and temporary files.
+**/docs/*.source.html
+**/docs/*.txt
+**/checks/package-check.json
+**/checks/build-check.json
+**/checks/server*.log
+**/.browser-profile-*/
+**/.offline-test-*/
+**/node_modules/
+**/.DS_Store
+**/Thumbs.db
+*.zip
+*.mp4
+*.gif
+*.log
+
+# Local credentials and developer-tool private settings are never versioned.
+**/.env
+**/.env.*
+**/.npmrc
+**/*.pem
+**/*.key
+**/*.p12
+**/project.private.config.json
+**/project.private.*.json

@@ -1,0 +1,44 @@
+{
+  "pass": true,
+  "isolatedWithoutAssetDirectory": true,
+  "offlineNetwork": true,
+  "exceptions": [],
+  "httpRequests": [],
+  "layouts": [
+    {
+      "label": "desktop",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "label": "mobile",
+      "overflow": false,
+      "broken": 0
+    }
+  ],
+  "startup": {
+    "ready": true,
+    "images": 112,
+    "embeddedImages": 112,
+    "externalScripts": 0,
+    "allImagesEmbedded": true,
+    "title": "假装上班有限公司 · V6 离线试玩"
+  },
+  "puzzle": {
+    "completed": true,
+    "onTime": 1,
+    "mood": 15
+  },
+  "pause": {
+    "paused": true,
+    "resumed": true,
+    "closed": true
+  },
+  "reload": {
+    "seed": 1198370656,
+    "paused": true,
+    "onTime": 1,
+    "resumeButton": true,
+    "sameRun": true
+  }
+}

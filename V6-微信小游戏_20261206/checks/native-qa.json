@@ -1,0 +1,298 @@
+{
+  "kind": "WeChat API mock + production Canvas renderer; not WeChat developer tools or a real phone",
+  "exceptions": [],
+  "layouts": [
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "office",
+      "horizontalOverflow": false,
+      "hits": 8,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "math",
+      "horizontalOverflow": false,
+      "hits": 17,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "puzzle4",
+      "horizontalOverflow": false,
+      "hits": 22,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "difference",
+      "horizontalOverflow": false,
+      "hits": 23,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "shop",
+      "horizontalOverflow": false,
+      "hits": 8,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "caught",
+      "horizontalOverflow": false,
+      "hits": 2,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "skills",
+      "horizontalOverflow": false,
+      "hits": 3,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "event",
+      "horizontalOverflow": false,
+      "hits": 2,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "weekend",
+      "horizontalOverflow": false,
+      "hits": 5,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "screen": "report",
+      "horizontalOverflow": false,
+      "hits": 1,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "office",
+      "horizontalOverflow": false,
+      "hits": 8,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "math",
+      "horizontalOverflow": false,
+      "hits": 17,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "puzzle4",
+      "horizontalOverflow": false,
+      "hits": 21,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "difference",
+      "horizontalOverflow": false,
+      "hits": 23,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "shop",
+      "horizontalOverflow": false,
+      "hits": 8,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "caught",
+      "horizontalOverflow": false,
+      "hits": 2,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "skills",
+      "horizontalOverflow": false,
+      "hits": 3,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "event",
+      "horizontalOverflow": false,
+      "hits": 2,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "weekend",
+      "horizontalOverflow": false,
+      "hits": 5,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 360,
+      "height": 780,
+      "screen": "report",
+      "horizontalOverflow": false,
+      "hits": 1,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "office",
+      "horizontalOverflow": false,
+      "hits": 8,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "math",
+      "horizontalOverflow": false,
+      "hits": 17,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "puzzle4",
+      "horizontalOverflow": false,
+      "hits": 21,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "difference",
+      "horizontalOverflow": false,
+      "hits": 23,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "shop",
+      "horizontalOverflow": false,
+      "hits": 8,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "caught",
+      "horizontalOverflow": false,
+      "hits": 2,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "skills",
+      "horizontalOverflow": false,
+      "hits": 3,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "event",
+      "horizontalOverflow": false,
+      "hits": 2,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "weekend",
+      "horizontalOverflow": false,
+      "hits": 5,
+      "badHits": [],
+      "assetError": ""
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "screen": "report",
+      "horizontalOverflow": false,
+      "hits": 1,
+      "badHits": [],
+      "assetError": ""
+    }
+  ],
+  "interactions": {
+    "touchDrag": true,
+    "week": {
+      "phase": "report",
+      "onTime": 17,
+      "balance": 600,
+      "ending": "excellent",
+      "loops": 3038
+    },
+    "weekend": {
+      "week": 2,
+      "balance": 520,
+      "carried": true,
+      "phase": "work"
+    },
+    "background": {
+      "samePosition": true,
+      "paused": true,
+      "resumed": true
+    }
+  },
+  "pass": true
+}

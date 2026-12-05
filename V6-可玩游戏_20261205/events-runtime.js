@@ -1,0 +1,5 @@
+(function(root){'use strict';
+function sequenceAt(sequence,time){const duration=sequence.parts.reduce((n,p)=>n+p.durationMs,0);let t=((time%duration)+duration)%duration;for(const p of sequence.parts){if(t<p.durationMs)return{clip:p.clip,time:t,phase:p.clip.endsWith('_enter')?'进入':p.clip.endsWith('_hold')?'保持':'收手',duration};t-=p.durationMs;}return{clip:sequence.parts[0].clip,time:0,phase:'进入',duration};}
+function showcaseAt(sequence,time){const primary=sequence.parts.reduce((n,p)=>n+p.durationMs,0),duration=primary+1200;let t=((time%duration)+duration)%duration;if(t<primary)return sequenceAt(sequence,t);t-=primary;if(t<200)return{clip:sequence.parts.at(-1).clip,time:sequence.parts.at(-1).durationMs,phase:'站姿',duration};t-=200;if(t<800)return{clip:sequence.secondary,time:t,phase:'独立事件',duration};return{clip:sequence.secondary,time:800,phase:'站姿',duration};}
+const api={sequenceAt,showcaseAt};if(typeof module==='object'&&module.exports)module.exports=api;else root.V6EventRuntime=api;
+})(typeof window==='object'?window:globalThis);

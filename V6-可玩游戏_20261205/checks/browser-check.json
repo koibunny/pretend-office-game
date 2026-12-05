@@ -1,0 +1,449 @@
+{
+  "exceptions": [],
+  "layouts": [
+    {
+      "label": "desktop",
+      "screen": "idle",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "math",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "puzzle",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "difference",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "fetch",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "shop",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "caught",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "event",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "skills",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "weekend",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "desktop",
+      "screen": "report",
+      "width": 1360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "idle",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "math",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "puzzle",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "difference",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "fetch",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "shop",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "caught",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "event",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "skills",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "weekend",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "mobile",
+      "screen": "report",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "idle",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "math",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "puzzle",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "difference",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "fetch",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "shop",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "caught",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "event",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "skills",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "weekend",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "small-mobile",
+      "screen": "report",
+      "width": 360,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "idle",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "math",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "puzzle",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "difference",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "fetch",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "shop",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "caught",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "event",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "skills",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "weekend",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    },
+    {
+      "label": "wide-mobile",
+      "screen": "report",
+      "width": 430,
+      "overflow": false,
+      "broken": [],
+      "buttonsTooSmall": 0,
+      "panelVisible": true
+    }
+  ],
+  "interactions": {
+    "pointerPuzzle": true,
+    "wholeWeek": {
+      "phase": "report",
+      "onTime": 17,
+      "balance": 600,
+      "ending": "excellent",
+      "turns": 3039
+    },
+    "weekend": {
+      "saturday": 540,
+      "balance": 520,
+      "phase": "work",
+      "week": 2,
+      "carried": true,
+      "fridayPreserved": true
+    },
+    "touchPuzzle": true,
+    "backgroundPause": {
+      "assignmentStillUsable": true,
+      "frozen": true,
+      "resumed": true,
+      "dialogClosed": true
+    },
+    "keyboardDetail": {
+      "answers": 1,
+      "input": "",
+      "kind": "math",
+      "open": true,
+      "modal": null,
+      "paused": false,
+      "notice": "答对了，下一题。",
+      "focus": "<body><div class=\"app sheet-open\" id=\"app\">\n <header class=\"topbar\"><a class=\"brand\" href=\"#\" id=\"brand\"><span class=\"brand-mark\">假</span><span><b>假装上班有限公司</b><small>认真生活，适度上班。</small></span></a><div "
+    },
+    "keyboard": true,
+    "reload": {
+      "paused": true,
+      "position": "{\"position\":[555.6087531124767,707],\"direction\":\"e\"}",
+      "resumeButton": true,
+      "samePosition": true
+    }
+  },
+  "fileMode": {
+    "ready": true,
+    "images": 112,
+    "broken": 0
+  },
+  "pass": true
+}

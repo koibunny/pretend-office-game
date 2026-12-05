@@ -1,0 +1,10 @@
+{
+  "deviceOrientation": "portrait",
+  "showStatusBar": false,
+  "subpackages": [
+    {"name": "actors", "root": "packs/actors/"},
+    {"name": "npc", "root": "packs/npc/"},
+    {"name": "events", "root": "packs/events/"},
+    {"name": "content", "root": "packs/content/"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "mainBytes": 698316,
+  "totalBytes": 9166750,
+  "images": 112,
+  "limits": {
+    "main": 4194304,
+    "total": 31457280
+  }
+}
