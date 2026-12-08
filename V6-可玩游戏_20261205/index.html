@@ -1,9 +1,86 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#234c46"><title>假装上班有限公司 · V6 可玩版</title><link rel="stylesheet" href="style.css"></head>
-<body><div class="app" id="app">
- <header class="topbar"><a class="brand" href="#" id="brand"><span class="brand-mark">假</span><span><b>假装上班有限公司</b><small>认真生活，适度上班。</small></span></a><div class="top-status"><span id="calendar">第一周 · 周一</span><b id="office-time">09:00</b><button id="sound" class="icon-button" aria-label="开启音效">♪</button><button id="pause" class="icon-button" aria-label="暂停游戏">Ⅱ</button></div></header>
- <div class="workspace"><aside class="sidebar"><div class="badge">EMPLOYEE No. 001</div><h1>小摸的<br>上班日记<span>。</span></h1><p class="muted">准时交差，偷偷放松。<br>今天也要好好下班。</p><div class="vitals"><div class="metric-title">今日生命 <small id="heart-count">3 / 5</small></div><div id="hearts" class="hearts" aria-label="生命"></div><div class="metric-title">心情余额 <b id="mood">0 / 500</b></div><div class="meter"><i id="mood-fill"></i></div><p class="caption">摸鱼赚心情，补给换从容。</p></div><div class="salary-card"><small>可用工资</small><strong id="salary">¥0</strong><div><span>今日已赚 <b id="today-pay">¥0</b></span><span>今日实扣 <b id="today-fee">¥0</b></span></div><p>工资留给周末，心情购买补给。</p></div><div class="week-strip" id="week-strip"></div><div class="sidebar-bottom"><button data-action="journal">查看上班记录 <span>↗</span></button><button data-action="help">新员工手册 <span>?</span></button><small>V6 · 本地试玩版</small></div></aside>
- <main class="office"><div class="office-heading"><span><i class="status-dot"></i> 今日办公室</span><span id="shift-left">距下班 05:00</span></div><div class="stage" id="stage"><canvas id="world" width="1000" height="1400" aria-label="办公室地图，使用地点按钮自动寻路"></canvas><div id="room-labels"></div><div class="actor-label" id="hero-label">小摸</div><div class="map-notice" id="map-notice">总监还在办公室</div><div class="loading" id="loading">正在打开办公室…</div></div><div class="location-strip"><span><i class="status-dot"></i><b id="location">我的工位</b></span><span id="official" hidden>▣ 公务外出</span><span id="suspicion">怀疑 0</span></div><div class="work-progress"><i id="day-fill"></i></div><div class="mobile-vitals"><span id="mobile-hearts">♥ ♥ ♥</span><span id="mobile-mood">心情 0</span><span id="mobile-salary">¥0</span></div></main>
- <aside class="right-column"><section id="warning" class="warning" aria-live="polite"><span class="warning-icon">◎</span><div><b id="warning-title">总监还在办公室</b><p id="warning-detail">留意地图，给自己一点空当。</p></div><strong id="warning-time"></strong></section><section class="work-panel" id="panel"></section><div class="message" role="status" id="message">欢迎加入假装上班有限公司。</div></aside></div>
- <footer class="command-bar"><div><b id="activity-title">准备开始上班</b><small id="return-budget">坐好才算安全</small></div><button id="sprint" class="secondary" hidden>冲刺</button><button data-action="bag" class="secondary bag-button">背包 <span id="bag-count">0</span></button><button data-action="task" class="secondary">当前任务</button><button id="return" class="primary return-button">↩ 恢复工作</button></footer>
-</div><div class="veil" id="veil" hidden><section id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></section></div><input type="file" id="import-file" accept="application/json,.json" hidden><script src="data/config.js"></script><script src="data/art.js"></script><script src="runtime.js"></script><script src="events-runtime.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#234c46">
+<title>假装上班有限公司 · V6 可玩版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+ <div class="viewport">
+  <div class="stage" id="stage">
+   <canvas id="world" width="1800" height="1400" aria-label="办公室地图，点击房间前往"></canvas>
+   <div class="tension-vignette" id="tension-vignette" aria-hidden="true"></div>
+   <div id="room-labels"></div>
+   <div class="joystick" id="joystick" hidden><i id="joy-knob"></i></div>
+   <div class="bubbles" id="bubbles" aria-live="polite"></div>
+   <div class="actor-label" id="hero-label">小摸</div>
+   <div class="loading" id="loading">正在打开办公室…</div>
+  </div>
+ </div>
+
+ <header class="hud-top">
+  <div class="hud-group">
+   <div class="hud-pill hud-clock">
+    <span id="calendar">W1 周一</span>
+    <b id="office-time">09:00</b>
+    <small id="shift-left">05:00</small>
+    <span class="day-bar"><i id="day-fill"></i></span>
+   </div>
+   <div class="hud-pill hud-vitals">
+    <span id="hearts" class="hearts" aria-label="生命"></span>
+    <span class="hud-mood">☺ <b id="mood">0</b><i class="mood-mini"><em id="mood-fill"></em></i></span>
+    <span class="hud-salary">¥<b id="salary">0</b></span>
+    <span id="suspicion" class="hud-chip hud-sus" hidden>疑 0</span>
+    <span id="official" class="hud-chip hud-official" hidden>公务</span>
+   </div>
+  </div>
+  <div class="hud-group hud-tools">
+   <button data-action="chat" id="chat-btn" class="hud-icon hud-chat-btn" aria-label="工作消息">💬<em id="chat-badge" class="chat-badge" hidden>0</em></button>
+   <button data-action="journal" class="hud-icon" aria-label="上班记录">☰</button>
+   <button id="sound" class="hud-icon" aria-label="开启音效">♪</button>
+   <button id="pause" class="hud-icon" aria-label="暂停游戏">Ⅱ</button>
+  </div>
+ </header>
+
+ <div class="hud-alerts">
+  <div id="warning" class="hud-alert" hidden>
+   <span class="alert-dot">!</span>
+   <b id="warning-title"></b>
+   <strong id="warning-time"></strong>
+  </div>
+  <div id="event-hud" class="hud-event" hidden></div>
+  <div id="chat-alert" class="hud-chat-toast" hidden></div>
+  <div id="save-toast" class="hud-toast" hidden></div>
+ </div>
+
+ <section class="hud-drawer" id="panel" hidden></section>
+
+ <footer class="hud-bottom">
+  <div class="hud-context" id="hud-context"></div>
+  <div class="hud-dock">
+   <button id="sprint" class="hud-btn hud-sprint" hidden>⚡ 冲刺</button>
+   <button data-action="task" id="task-btn" class="hud-btn hud-task">
+    <span id="task-btn-label">📝 任务</span>
+    <b id="task-btn-time"></b>
+   </button>
+   <button data-action="bag" class="hud-btn hud-bag">🎒 <span id="bag-count">0</span></button>
+   <button id="return" class="hud-btn primary return-button">↩ 恢复工作</button>
+  </div>
+ </footer>
+</div>
+
+<div class="veil" id="veil" hidden>
+ <section id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></section>
+</div>
+<input type="file" id="import-file" accept="application/json,.json" hidden>
+<script src="data/config.js"></script>
+<script src="data/art.js"></script>
+<script src="runtime.js"></script>
+<script src="events-runtime.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
