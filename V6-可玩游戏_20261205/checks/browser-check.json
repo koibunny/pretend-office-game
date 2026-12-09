@@ -8,7 +8,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "desktop",
@@ -62,7 +62,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "desktop",
@@ -71,7 +71,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "desktop",
@@ -80,7 +80,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "desktop",
@@ -89,7 +89,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "desktop",
@@ -98,7 +98,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "mobile",
@@ -107,7 +107,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "mobile",
@@ -161,7 +161,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "mobile",
@@ -170,7 +170,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "mobile",
@@ -179,7 +179,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "mobile",
@@ -188,7 +188,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "mobile",
@@ -197,7 +197,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "small-mobile",
@@ -206,7 +206,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "small-mobile",
@@ -260,7 +260,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "small-mobile",
@@ -269,7 +269,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "small-mobile",
@@ -278,7 +278,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "small-mobile",
@@ -287,7 +287,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "small-mobile",
@@ -296,7 +296,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "wide-mobile",
@@ -305,7 +305,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "wide-mobile",
@@ -359,7 +359,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "wide-mobile",
@@ -368,7 +368,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "wide-mobile",
@@ -377,7 +377,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "wide-mobile",
@@ -386,7 +386,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     },
     {
       "label": "wide-mobile",
@@ -395,7 +395,7 @@
       "overflow": false,
       "broken": [],
       "buttonsTooSmall": 0,
-      "panelVisible": true
+      "panelVisible": false
     }
   ],
   "interactions": {
@@ -430,12 +430,12 @@
       "modal": null,
       "paused": false,
       "notice": "答对了，下一题。",
-      "focus": "<body><div class=\"app sheet-open\" id=\"app\">\n <header class=\"topbar\"><a class=\"brand\" href=\"#\" id=\"brand\"><span class=\"brand-mark\">假</span><span><b>假装上班有限公司</b><small>认真生活，适度上班。</small></span></a><div "
+      "focus": "<body class=\"\">\n<div class=\"app\" id=\"app\">\n <div class=\"viewport\">\n  <div class=\"stage\" id=\"stage\">\n   <canvas id=\"world\" width=\"660\" height=\"1400\" aria-label=\"办公室地图，点击房间前往\"></canvas>\n   <div class=\"t"
     },
     "keyboard": true,
     "reload": {
       "paused": true,
-      "position": "{\"position\":[555.6087531124767,707],\"direction\":\"e\"}",
+      "position": "{\"position\":[522.6520196571312,695],\"direction\":\"e\"}",
       "resumeButton": true,
       "samePosition": true
     }
